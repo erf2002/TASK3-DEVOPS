@@ -1,1 +1,1 @@
-## Task: Setup CI/CD\n- Created Jenkins pipeline\n- Integrated with GitHub Actions
+## Task: Build a Version-Controlled DevOps Project with Git
